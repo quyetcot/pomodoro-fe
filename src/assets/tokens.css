@@ -1,0 +1,23 @@
+/* Màu lấy từ design/*.html. Đổi màu thì sửa cả src/config/theme.ts */
+:root {
+  --paper: #faf6ee;
+  --card: #fffdf8;
+  --ink: #2e2a26;
+  --mute: #6f665c;
+  --line: #e4d9c8;
+  --tomato: #c63f24;
+  --unripe: #f7e3cf;
+  --leaf: #55744a;
+  --err: #b3261e;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(
+      circle at 50% 38%,
+      var(--card) 0,
+      var(--paper) 62%
+    )
+    fixed;
+  color: var(--ink);
+}

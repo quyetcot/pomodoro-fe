@@ -1,0 +1,17 @@
+/* Tên app ở đầu màn hình, để người dùng biết mình đang ở đâu */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  letter-spacing: 0.04em;
+}
+
+/* Chấm đỏ cà chua: dấu nhận diện của PomoHaven */
+.dot {
+  width: 0.55em;
+  height: 0.55em;
+  border-radius: 50%;
+  background: var(--tomato);
+}
